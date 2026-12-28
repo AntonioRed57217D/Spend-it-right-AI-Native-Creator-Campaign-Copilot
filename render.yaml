@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: spend-it-right-encode2027
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health

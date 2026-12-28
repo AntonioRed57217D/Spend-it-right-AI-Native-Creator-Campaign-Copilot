@@ -1,0 +1,25 @@
+{
+  "source": "Public Indian YouTube Trending Videos Dataset (Kaggle datasnaek/youtube-new; GitHub mirror MayurDeshmukh10/youtube_analysis/INvideos.csv)",
+  "total_unique_posts": 16306,
+  "unique_anonymized_creators": 1422,
+  "date_min": "2017-11-07 06:01:50+00:00",
+  "date_max": "2018-06-13 18:05:15+00:00",
+  "as_of_today_date": "2018-05-01",
+  "split_counts": {
+    "train": 11779,
+    "test": 2842,
+    "calibration": 1685
+  },
+  "topic_counts": {
+    "Music & Entertainment": 6589,
+    "News & Politics": 2994,
+    "Youth Comedy & Relatable": 2526,
+    "Lifestyle & Daily Vlogs": 1500,
+    "College & Youth Education": 1098,
+    "Skincare & Beauty": 673,
+    "Tech & Gadgets": 563,
+    "Fitness & Sports": 363
+  },
+  "test_posts_with_prior_history": 2761,
+  "test_creators_with_prior_history": 480
+}
